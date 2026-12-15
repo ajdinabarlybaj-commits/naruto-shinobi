@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AR режимі — Шиноби жолы</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="ar.css">
+</head>
+<body class="ar">
+  <video id="video" playsinline muted></video>
+  <canvas id="stage"></canvas>
+  <div id="flash"></div>
+  <div id="jname"></div>
+
+  <header class="ar-top">
+    <a href="index.html" class="ar-back">← Басты бет</a>
+    <div class="ar-seal">
+      <span id="sealLabel">Қолыңды камераға көрсет</span>
+      <div class="bar"><i id="sealBar"></i></div>
+    </div>
+    <div class="ar-tools">
+      <button id="dbgBtn" title="Қол мен беттің нүктелерін көрсету">🦴</button>
+      <button id="soundBtn" title="Дыбыс">🔊</button>
+    </div>
+  </header>
+
+  <div class="ar-guide" id="guide"></div>
+
+  <div class="ar-start" id="startScreen">
+    <div class="ar-card">
+      <div class="logo-k big">忍</div>
+      <h1>AR режимі</h1>
+      <p>Камераны қос та, денеңмен белгі жаса. Расенган алақаныңда айналады, Шаринган өз көзіңде жанады, от шары аузыңнан шығады, ал клондарың қасыңда тұрады.</p>
+      <ul>
+        <li>💡 Бөлме жарық болсын</li>
+        <li>📏 Камерадан 1–1,5 метр қашық тұр: бетің мен екі қолың кадрға сыйсын</li>
+        <li>⏱ Белгіні жарты секунд ұстап тұр, сонда жоғарыдағы жолақ толады</li>
+      </ul>
+      <button class="btn primary" id="startBtn">📷 Камераны қосу</button>
+      <p class="ar-status" id="status"></p>
+      <p class="muted">Видео ешқайда жіберілмейді, бәрі осы браузердің ішінде өңделеді.</p>
+    </div>
+  </div>
+
+  <script src="core.js"></script>
+  <script src="ar.js"></script>
+</body>
+</html>
